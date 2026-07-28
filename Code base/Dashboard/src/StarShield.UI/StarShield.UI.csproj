@@ -1,0 +1,51 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Platforms>AnyCPU;x64</Platforms>
+    <PlatformTarget>x64</PlatformTarget>
+    <AssemblyName>StarShield.UI</AssemblyName>
+    <RootNamespace>StarShield.UI</RootNamespace>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationIcon>Assets\Icons\app-icon.ico</ApplicationIcon>
+  </PropertyGroup>
+  <ItemGroup>
+    <Resource Include="Assets\Icons\*.png" />
+    <Resource Include="Assets\Icons\app-icon.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\StarShield.Core\StarShield.Core.csproj" />
+    <ProjectReference Include="..\StarShield.Engine\StarShield.Engine.vcxproj"
+                      ReferenceOutputAssembly="false" />
+    <ProjectReference Include="..\..\..\Monitoring\src\StarShield.Monitoring.UI\StarShield.Monitoring.UI.csproj" />
+    <ProjectReference Include="..\..\..\Monitoring\src\StarShield.Monitoring.Engine\StarShield.Monitoring.Engine.vcxproj"
+                      ReferenceOutputAssembly="false" />
+    <ProjectReference Include="..\..\..\Scan\src\StarShield.Scan.UI\StarShield.Scan.UI.csproj" />
+  </ItemGroup>
+  <Target Name="CopyNativeEngine" AfterTargets="Build">
+    <Copy SourceFiles="$(MSBuildProjectDirectory)\..\StarShield.Engine\$(Configuration)\StarShield.Engine.dll"
+          DestinationFolder="$(TargetDir)"
+          SkipUnchangedFiles="true"
+          Condition="Exists('$(MSBuildProjectDirectory)\..\StarShield.Engine\$(Configuration)\StarShield.Engine.dll')" />
+  </Target>
+  <Target Name="CopyMonitoringNativeEngine" AfterTargets="Build">
+    <Copy SourceFiles="$(MSBuildProjectDirectory)\..\..\..\Monitoring\src\StarShield.Monitoring.Engine\$(Configuration)\StarShield.Monitoring.Engine.dll"
+          DestinationFolder="$(TargetDir)"
+          SkipUnchangedFiles="true"
+          Condition="Exists('$(MSBuildProjectDirectory)\..\..\..\Monitoring\src\StarShield.Monitoring.Engine\$(Configuration)\StarShield.Monitoring.Engine.dll')" />
+  </Target>
+  <Target Name="CopyLibYaraRuntimeHost" AfterTargets="Build">
+    <PropertyGroup>
+      <LibYaraRuntimeDir>$(TargetDir)runtimes\win-x64\lib\net8.0</LibYaraRuntimeDir>
+      <LibYaraIjwHost>$(NuGetPackageRoot)microsoft.o365.security.native.libyara.net.core\4.5.5\runtimes\win-x64\native\Ijwhost.dll</LibYaraIjwHost>
+    </PropertyGroup>
+    <MakeDir Directories="$(LibYaraRuntimeDir)" />
+    <Copy SourceFiles="$(LibYaraIjwHost)"
+          DestinationFolder="$(LibYaraRuntimeDir)"
+          SkipUnchangedFiles="true"
+          Condition="Exists('$(LibYaraIjwHost)')" />
+  </Target>
+</Project>

@@ -1,0 +1,35 @@
+{
+  "version": 2,
+  "dgSpecHash": "uVXJcpZ3Qzg=",
+  "success": true,
+  "projectFilePath": "D:\\Project\\Code base\\Scan\\src\\StarShield.Scan.UI\\StarShield.Scan.UI.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\zhiqi\\.nuget\\packages\\microsoft.data.sqlite\\9.0.9\\microsoft.data.sqlite.9.0.9.nupkg.sha512",
+    "C:\\Users\\zhiqi\\.nuget\\packages\\microsoft.data.sqlite.core\\9.0.9\\microsoft.data.sqlite.core.9.0.9.nupkg.sha512",
+    "C:\\Users\\zhiqi\\.nuget\\packages\\microsoft.net.illink.tasks\\10.0.10\\microsoft.net.illink.tasks.10.0.10.nupkg.sha512",
+    "C:\\Users\\zhiqi\\.nuget\\packages\\microsoft.o365.security.native.libyara.net.core\\4.5.5\\microsoft.o365.security.native.libyara.net.core.4.5.5.nupkg.sha512",
+    "C:\\Users\\zhiqi\\.nuget\\packages\\sqlitepclraw.bundle_e_sqlite3\\2.1.10\\sqlitepclraw.bundle_e_sqlite3.2.1.10.nupkg.sha512",
+    "C:\\Users\\zhiqi\\.nuget\\packages\\sqlitepclraw.core\\2.1.10\\sqlitepclraw.core.2.1.10.nupkg.sha512",
+    "C:\\Users\\zhiqi\\.nuget\\packages\\sqlitepclraw.lib.e_sqlite3\\2.1.10\\sqlitepclraw.lib.e_sqlite3.2.1.10.nupkg.sha512",
+    "C:\\Users\\zhiqi\\.nuget\\packages\\sqlitepclraw.provider.e_sqlite3\\2.1.10\\sqlitepclraw.provider.e_sqlite3.2.1.10.nupkg.sha512",
+    "C:\\Users\\zhiqi\\.nuget\\packages\\system.management\\9.0.9\\system.management.9.0.9.nupkg.sha512",
+    "C:\\Users\\zhiqi\\.nuget\\packages\\microsoft.netcore.app.runtime.win-x64\\10.0.10\\microsoft.netcore.app.runtime.win-x64.10.0.10.nupkg.sha512",
+    "C:\\Users\\zhiqi\\.nuget\\packages\\microsoft.windowsdesktop.app.runtime.win-x64\\10.0.10\\microsoft.windowsdesktop.app.runtime.win-x64.10.0.10.nupkg.sha512",
+    "C:\\Users\\zhiqi\\.nuget\\packages\\microsoft.aspnetcore.app.runtime.win-x64\\10.0.10\\microsoft.aspnetcore.app.runtime.win-x64.10.0.10.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1903",
+      "level": "Warning",
+      "message": "包 \"SQLitePCLRaw.lib.e_sqlite3\" 2.1.10 具有已知的 高 严重性漏洞，https://github.com/advisories/GHSA-2m69-gcr7-jv3q",
+      "projectPath": "D:\\Project\\Code base\\Scan\\src\\StarShield.Scan.UI\\StarShield.Scan.UI.csproj",
+      "warningLevel": 1,
+      "filePath": "D:\\Project\\Code base\\Scan\\src\\StarShield.Scan.UI\\StarShield.Scan.UI.csproj",
+      "libraryId": "SQLitePCLRaw.lib.e_sqlite3",
+      "targetGraphs": [
+        "net10.0-windows",
+        "net10.0-windows/win-x64"
+      ]
+    }
+  ]
+}

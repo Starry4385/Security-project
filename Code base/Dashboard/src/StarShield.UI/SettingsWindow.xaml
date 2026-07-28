@@ -1,0 +1,165 @@
+<Window x:Class="StarShield.UI.SettingsWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="StarShield Settings"
+        Width="560" Height="490"
+        WindowStartupLocation="CenterOwner"
+        WindowStyle="None"
+        ResizeMode="NoResize"
+        ShowInTaskbar="False"
+        Background="#030C1E">
+    <Window.Resources>
+        <Style x:Key="EngineOptionStyle" TargetType="RadioButton">
+            <Setter Property="Foreground" Value="#EFF4FF"/>
+            <Setter Property="Cursor" Value="Hand"/>
+            <Setter Property="Margin" Value="0,0,0,10"/>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="RadioButton">
+                        <Border x:Name="Card"
+                                Background="#071630"
+                                BorderBrush="#123B65"
+                                BorderThickness="1"
+                                CornerRadius="9"
+                                Padding="15,13">
+                            <Grid>
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="28"/>
+                                    <ColumnDefinition Width="*"/>
+                                </Grid.ColumnDefinitions>
+                                <Border x:Name="RadioRing"
+                                        Width="18" Height="18"
+                                        BorderBrush="#6F8FB5"
+                                        BorderThickness="2"
+                                        CornerRadius="9"
+                                        VerticalAlignment="Top"
+                                        Margin="0,2,0,0">
+                                    <Ellipse x:Name="RadioDot"
+                                             Width="8" Height="8"
+                                             Fill="#20A0FF"
+                                             Visibility="Collapsed"/>
+                                </Border>
+                                <ContentPresenter Grid.Column="1"/>
+                            </Grid>
+                        </Border>
+                        <ControlTemplate.Triggers>
+                            <Trigger Property="IsMouseOver" Value="True">
+                                <Setter TargetName="Card" Property="Background" Value="#0A1E3D"/>
+                                <Setter TargetName="Card" Property="BorderBrush" Value="#1766A5"/>
+                            </Trigger>
+                            <Trigger Property="IsChecked" Value="True">
+                                <Setter TargetName="Card" Property="Background" Value="#082044"/>
+                                <Setter TargetName="Card" Property="BorderBrush" Value="#168BEB"/>
+                                <Setter TargetName="RadioRing" Property="BorderBrush" Value="#20A0FF"/>
+                                <Setter TargetName="RadioDot" Property="Visibility" Value="Visible"/>
+                            </Trigger>
+                        </ControlTemplate.Triggers>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+
+        <Style x:Key="DialogButtonStyle" TargetType="Button">
+            <Setter Property="Height" Value="38"/>
+            <Setter Property="MinWidth" Value="96"/>
+            <Setter Property="Padding" Value="18,0"/>
+            <Setter Property="Foreground" Value="#E9F1FF"/>
+            <Setter Property="Background" Value="#0A1E3D"/>
+            <Setter Property="BorderBrush" Value="#174D79"/>
+            <Setter Property="BorderThickness" Value="1"/>
+            <Setter Property="Cursor" Value="Hand"/>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="Button">
+                        <Border x:Name="ButtonBorder"
+                                Background="{TemplateBinding Background}"
+                                BorderBrush="{TemplateBinding BorderBrush}"
+                                BorderThickness="{TemplateBinding BorderThickness}"
+                                CornerRadius="7">
+                            <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                        </Border>
+                        <ControlTemplate.Triggers>
+                            <Trigger Property="IsMouseOver" Value="True">
+                                <Setter TargetName="ButtonBorder" Property="Background" Value="#123A63"/>
+                            </Trigger>
+                        </ControlTemplate.Triggers>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+    </Window.Resources>
+
+    <Border BorderBrush="#145586" BorderThickness="1" CornerRadius="10" Background="#030C1E">
+        <Grid>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="58"/>
+                <RowDefinition Height="*"/>
+                <RowDefinition Height="66"/>
+            </Grid.RowDefinitions>
+
+            <Grid Background="#06152D" MouseLeftButtonDown="DragDialog">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="52"/>
+                </Grid.ColumnDefinitions>
+                <StackPanel Margin="20,0,0,0" VerticalAlignment="Center">
+                    <TextBlock Text="Settings" FontSize="18" FontWeight="SemiBold" Foreground="#F3F7FF"/>
+                    <TextBlock Text="Scan engine preferences" FontSize="12" Foreground="#8EA5C3" Margin="0,2,0,0"/>
+                </StackPanel>
+                <Button Grid.Column="1" Content="×" FontSize="20"
+                        Foreground="#AFC1DA" Background="Transparent" BorderThickness="0"
+                        Cursor="Hand" Click="CancelSettings"/>
+            </Grid>
+
+            <StackPanel Grid.Row="1" Margin="22,18,22,8">
+                <TextBlock Text="Choose which engine runs security scans"
+                           FontSize="15" FontWeight="SemiBold" Foreground="#EAF1FC" Margin="0,0,0,5"/>
+                <TextBlock Text="The selection applies to quick, full, and custom scans."
+                           FontSize="12" Foreground="#8EA5C3" Margin="0,0,0,15"/>
+
+                <RadioButton x:Name="BothEnginesOption" GroupName="ScanEngine"
+                             Style="{StaticResource EngineOptionStyle}">
+                    <StackPanel>
+                        <StackPanel Orientation="Horizontal">
+                            <TextBlock Text="Both engines" FontSize="14" FontWeight="SemiBold"/>
+                            <Border Background="#0C714F" CornerRadius="4" Margin="10,0,0,0" Padding="6,2">
+                                <TextBlock Text="Recommended" FontSize="10" Foreground="#D8FFF0"/>
+                            </Border>
+                        </StackPanel>
+                        <TextBlock Text="Microsoft Defender followed by StarShield local analysis."
+                                   FontSize="12" Foreground="#9DAFC8" Margin="0,5,0,0"/>
+                    </StackPanel>
+                </RadioButton>
+
+                <RadioButton x:Name="LocalEngineOption" GroupName="ScanEngine"
+                             Style="{StaticResource EngineOptionStyle}">
+                    <StackPanel>
+                        <TextBlock Text="StarShield local engine" FontSize="14" FontWeight="SemiBold"/>
+                        <TextBlock Text="Use local YARA, AMSI, and cached threat intelligence only."
+                                   FontSize="12" Foreground="#9DAFC8" Margin="0,5,0,0"/>
+                    </StackPanel>
+                </RadioButton>
+
+                <RadioButton x:Name="DefenderEngineOption" GroupName="ScanEngine"
+                             Style="{StaticResource EngineOptionStyle}">
+                    <StackPanel>
+                        <TextBlock Text="Microsoft Defender" FontSize="14" FontWeight="SemiBold"/>
+                        <TextBlock Text="Use the Windows Defender command-line scanning engine only."
+                                   FontSize="12" Foreground="#9DAFC8" Margin="0,5,0,0"/>
+                    </StackPanel>
+                </RadioButton>
+            </StackPanel>
+
+            <Border Grid.Row="2" BorderBrush="#123754" BorderThickness="0,1,0,0" Background="#06152D">
+                <StackPanel Orientation="Horizontal" HorizontalAlignment="Right"
+                            VerticalAlignment="Center" Margin="0,0,18,0">
+                    <Button Content="Cancel" Style="{StaticResource DialogButtonStyle}"
+                            Margin="0,0,10,0" Click="CancelSettings"/>
+                    <Button Content="Apply" Style="{StaticResource DialogButtonStyle}"
+                            Background="#087EE5" BorderBrush="#1596FF"
+                            FontWeight="SemiBold" Click="ApplySettings"/>
+                </StackPanel>
+            </Border>
+        </Grid>
+    </Border>
+</Window>

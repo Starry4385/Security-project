@@ -1,0 +1,27 @@
+C:\Users\zhiqi\Downloads\Project-20260727T034324Z-1-001\Project\Code base\Dashboard\src\StarShield.Core\bin\Release\net10.0-windows\StarShield.Core.deps.json
+C:\Users\zhiqi\Downloads\Project-20260727T034324Z-1-001\Project\Code base\Dashboard\src\StarShield.Core\bin\Release\net10.0-windows\StarShield.Core.dll
+C:\Users\zhiqi\Downloads\Project-20260727T034324Z-1-001\Project\Code base\Dashboard\src\StarShield.Core\bin\Release\net10.0-windows\StarShield.Core.pdb
+C:\Users\zhiqi\Downloads\Project-20260727T034324Z-1-001\Project\Code base\Dashboard\src\StarShield.Core\obj\Release\net10.0-windows\StarShield.Core.csproj.AssemblyReference.cache
+C:\Users\zhiqi\Downloads\Project-20260727T034324Z-1-001\Project\Code base\Dashboard\src\StarShield.Core\obj\Release\net10.0-windows\StarShield.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\zhiqi\Downloads\Project-20260727T034324Z-1-001\Project\Code base\Dashboard\src\StarShield.Core\obj\Release\net10.0-windows\StarShield.Core.AssemblyInfoInputs.cache
+C:\Users\zhiqi\Downloads\Project-20260727T034324Z-1-001\Project\Code base\Dashboard\src\StarShield.Core\obj\Release\net10.0-windows\StarShield.Core.AssemblyInfo.cs
+C:\Users\zhiqi\Downloads\Project-20260727T034324Z-1-001\Project\Code base\Dashboard\src\StarShield.Core\obj\Release\net10.0-windows\StarShield.Core.csproj.CoreCompileInputs.cache
+C:\Users\zhiqi\Downloads\Project-20260727T034324Z-1-001\Project\Code base\Dashboard\src\StarShield.Core\obj\Release\net10.0-windows\StarShield.Core.dll
+C:\Users\zhiqi\Downloads\Project-20260727T034324Z-1-001\Project\Code base\Dashboard\src\StarShield.Core\obj\Release\net10.0-windows\refint\StarShield.Core.dll
+C:\Users\zhiqi\Downloads\Project-20260727T034324Z-1-001\Project\Code base\Dashboard\src\StarShield.Core\obj\Release\net10.0-windows\StarShield.Core.pdb
+C:\Users\zhiqi\Downloads\Project-20260727T034324Z-1-001\Project\Code base\Dashboard\src\StarShield.Core\obj\Release\net10.0-windows\ref\StarShield.Core.dll
+D:\Project\Code base\Dashboard\src\StarShield.Core\bin\Release\net10.0-windows\StarShield.Core.deps.json
+D:\Project\Code base\Dashboard\src\StarShield.Core\bin\Release\net10.0-windows\StarShield.Core.dll
+D:\Project\Code base\Dashboard\src\StarShield.Core\bin\Release\net10.0-windows\StarShield.Core.pdb
+D:\Project\Code base\Dashboard\src\StarShield.Core\obj\Release\net10.0-windows\StarShield.Core.csproj.AssemblyReference.cache
+D:\Project\Code base\Dashboard\src\StarShield.Core\obj\Release\net10.0-windows\StarShield.Core.GeneratedMSBuildEditorConfig.editorconfig
+D:\Project\Code base\Dashboard\src\StarShield.Core\obj\Release\net10.0-windows\StarShield.Core.AssemblyInfoInputs.cache
+D:\Project\Code base\Dashboard\src\StarShield.Core\obj\Release\net10.0-windows\StarShield.Core.AssemblyInfo.cs
+D:\Project\Code base\Dashboard\src\StarShield.Core\obj\Release\net10.0-windows\StarShield.Core.csproj.CoreCompileInputs.cache
+D:\Project\Code base\Dashboard\src\StarShield.Core\obj\Release\net10.0-windows\StarShield.Core.dll
+D:\Project\Code base\Dashboard\src\StarShield.Core\obj\Release\net10.0-windows\refint\StarShield.Core.dll
+D:\Project\Code base\Dashboard\src\StarShield.Core\obj\Release\net10.0-windows\StarShield.Core.pdb
+D:\Project\Code base\Dashboard\src\StarShield.Core\obj\Release\net10.0-windows\ref\StarShield.Core.dll
+D:\Project\.yara-regression-output\Release\net10.0-windows\StarShield.Core.deps.json
+D:\Project\.yara-regression-output\Release\net10.0-windows\StarShield.Core.dll
+D:\Project\.yara-regression-output\Release\net10.0-windows\StarShield.Core.pdb
